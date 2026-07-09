@@ -1,0 +1,21 @@
+{
+  "name": "@wain/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wain shared core: types, scoring, passport, privacy, analytics, i18n, demo seed data, mock data layer",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}

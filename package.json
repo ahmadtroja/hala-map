@@ -1,0 +1,24 @@
+{
+  "name": "wain-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Wain / وين — Saudi live-discovery heatmap + gamified passport (MVP, demo data)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspace=@wain/shared",
+    "test:shared": "npm run test --workspace=@wain/shared",
+    "build": "npm run build:admin",
+    "build:admin": "npm run build --workspace=@wain/admin",
+    "build:mobile": "npm run build --workspace=@wain/mobile",
+    "check:secrets": "bash scripts/check-secrets.sh",
+    "verify": "npm run typecheck && npm run lint && npm run test && npm run build:admin && npm run check:secrets"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
